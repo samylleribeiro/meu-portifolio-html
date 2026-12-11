@@ -432,6 +432,16 @@ const MeusProjetos =[
         descricao:"Um diário pessoal,onde o usuário vai anotar suas memórias salva-las, ficando salvar no botão minhas anotações.",
         link:"https://samylleribeiro.github.io/diario/",
     },
+      {
+        titulo:"Dividir Conta",
+        descricao:"Um projeto para dividir a conta entre amigos, calculando a quantidade que cada um deve pagar.",
+        link:"https://samylleribeiro.github.io/calculadora-dividir-conta/",
+    },
+     {
+        titulo:"Bíblia Católica",
+        descricao:"Um projeto que apresenta a bíblia sagrada católica, com opção de ler ou ouvir capítulos e versículos, além de devocionais e orações.",
+        link:"https://biblia-sagrada-catolica.vercel.app/",
+    },
 ];
 // Gerar os cards(caixinhas) dos projetos dinamicamente
 const container =document.querySelector(".container-meus-projetos");
