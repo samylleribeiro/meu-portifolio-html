@@ -432,6 +432,11 @@ const MeusProjetos =[
         descricao:"Um diário pessoal,onde o usuário vai anotar suas memórias salva-las, ficando salvar no botão minhas anotações.",
         link:"https://samylleribeiro.github.io/diario/",
     },
+       {
+        titulo:"Diário",
+        descricao:"O mesmo Diário, esse construído em react",
+        link:"https://diario-pessoal-react.vercel.app",
+    },
       {
         titulo:"Dividir Conta",
         descricao:"Um projeto para dividir a conta entre amigos, calculando a quantidade que cada um deve pagar.",
@@ -441,6 +446,11 @@ const MeusProjetos =[
         titulo:"Bíblia Católica",
         descricao:"Um projeto que apresenta a bíblia sagrada católica, com opção de ler ou ouvir capítulos e versículos, além de devocionais e orações.",
         link:"https://biblia-sagrada-catolica.vercel.app/",
+    },
+      {
+        titulo:"Calculadora em react",
+        descricao:"Um projeto que apresenta uma calculadora, onde é possível realizar várias operações matemáticas.",
+        link:"https://calculadora-multiplas-operacoes.vercel.app/",
     },
 ];
 // Gerar os cards(caixinhas) dos projetos dinamicamente
